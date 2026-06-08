@@ -1,0 +1,25 @@
+{
+  "name": "clawvisor-public",
+  "version": "0.1.0",
+  "description": "Clean-room TypeScript demo of an authorization layer for AI agents.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "demo": "npm run build && node dist/index.js",
+    "test": "npm run build && node --test dist/*.test.js"
+  },
+  "keywords": [
+    "authorization",
+    "ai-agents",
+    "policy",
+    "audit",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2"
+  }
+}
